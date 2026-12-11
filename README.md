@@ -1,27 +1,30 @@
-# Défis de l'innovation Édurénov #2 – Lauréats 2026
+# Défis de l'innovation Édurénov – Les lauréats
 
-Page de présentation des 15 lauréats et des 8 trophées des Défis de l'innovation Édurénov (saison 2), pour la remise des prix du 15 décembre 2026 au Hub des Territoires.
+Site des lauréats des Défis de l'innovation Édurénov : Défis #2 (gestion de l'eau, outils d'aide à la décision) puis Défis #1 (rénovation responsable, confort d'été), avec les 16 trophées.
 
-Site statique : un seul fichier `index.html` et un dossier `assets/` (logos). Aucune installation ni compilation.
-La page s'adapte au téléphone, à la tablette et à l'ordinateur, en thème clair comme sombre.
+Site statique : `index.html` + dossier `assets/` (logos). Aucune installation, aucune compilation.
+Compatible téléphone, tablette et ordinateur, en thème clair comme sombre.
 
-## Mise en ligne avec GitHub Pages
+En ligne : https://impulsepartners.github.io/EduRenov-Laureats/
 
-1. Sur github.com, créer un dépôt **public** (par exemple `edurenov-laureats`).
-2. Sur la page du dépôt, cliquer **Add file → Upload files** et glisser le **contenu** de ce dossier : `index.html`, le dossier `assets/`, `.nojekyll` et ce `README.md`. Valider avec **Commit changes**.
-3. Aller dans **Settings → Pages**. Dans *Build and deployment*, choisir **Source : Deploy from a branch**, puis la branche **main** et le dossier **/ (root)**. Cliquer **Save**.
-4. Après une à deux minutes, le site est en ligne à l'adresse :
-   `https://<votre-compte>.github.io/edurenov-laureats/`
+## Mettre à jour le dépôt GitHub
 
-> Le fichier `.nojekyll` peut être masqué par votre ordinateur (il commence par un point). S'il n'est pas envoyé, le site fonctionne quand même.
+1. Ouvrir le dépôt `EduRenov-Laureats` sur github.com.
+2. **Add file → Upload files**, puis glisser le **contenu** de ce dossier : `index.html`, le dossier `assets`, `.nojekyll` et `README.md`.
+   L'ancien `index.html` est remplacé automatiquement.
+3. **Commit changes**. Le site se met à jour en une à deux minutes (Settings → Pages doit rester sur la branche `main`, dossier `/ (root)`).
 
 ## Modifier le contenu
 
-Toutes les données sont en bas de `index.html`, dans le tableau `const L = [ ... ]` :
-une entrée par lauréat (`co` société, `sol` solution, `s` description de la solution, `c` description de l'entreprise, `who` contact, `mail`, `site`, `trophy`).
-Les valeurs possibles de `trophy` sont `"impact"`, `"deploy"`, `"innov"`, `"coeur"` ou `null`.
+Tout est dans le `<script>` en bas de `index.html` :
 
-Pour changer un logo, remplacer le fichier correspondant dans `assets/` en gardant le même nom.
+- `SESSIONS` : l'ordre des sessions affichées (la plus récente en premier).
+- `DEFIS` : nom et couleur de chaque défi.
+- `L2` (Défis #2) et `L1` (Défis #1) : une entrée par lauréat —
+  `co` société, `sol` solution, `s` description de la solution, `c` description de l'entreprise,
+  `rex` retour d'expérience (facultatif), `who` contact, `mail` (une ou plusieurs adresses), `site`, `logo`,
+  `trophy` : `"impact"`, `"deploy"`, `"innov"`, `"coeur"` ou `null`.
 
-Pour rendre la page invisible des moteurs de recherche, ajouter dans le `<head>` :
-`<meta name="robots" content="noindex">`
+Pour ajouter une session 3 : ajouter une ligne dans `SESSIONS` (en premier), ses défis dans `DEFIS`, un tableau `L3`, puis `const ALL = [...L3, ...L2, ...L1];`.
+
+Pour changer un logo, remplacer le fichier dans `assets/` (ou `assets/s1/`) en gardant le même nom.

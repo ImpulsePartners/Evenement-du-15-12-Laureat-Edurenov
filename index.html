@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lauréats Édurénov 2026</title>
-<meta name="description" content="Palmarès et fiches des 15 lauréats des Défis de l'innovation Édurénov #2 : gestion de l'eau et outils d'aide à la décision. Remise des prix le 15 décembre 2026 au Hub des Territoires.">
+<meta name="description" content="Les lauréats et les trophées des Défis de l'innovation Édurénov : Défis #2 (gestion de l'eau, outils d'aide à la décision) et Défis #1 (rénovation responsable, confort d'été).">
 <meta name="theme-color" content="#e30613">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Défis de l'innovation Édurénov #2 – Les lauréats 2026">
-<meta property="og:description" content="15 lauréats, 2 défis, 8 trophées. Remise des prix le 15 décembre 2026 au Hub des Territoires (Paris 13e).">
+<meta property="og:title" content="Défis de l'innovation Édurénov – Les lauréats 2026">
+<meta property="og:description" content="33 lauréats, 4 défis, 16 trophées : les solutions qui accélèrent la rénovation des écoles et des équipements sportifs.">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,8 +17,7 @@
 <style>
 :root{
   --red:#e30613; --red-ink:#c8050f; --red-soft:#fde8e9;
-  --green:#5fa82e; --green-ink:#3d7d1a; --green-soft:#eef6e7;
-  --blue:#7cc3e6; --gold:#b8860b; --gold-soft:#fbf3dc;
+  --green:#5fa82e; --green-ink:#3d7d1a;
   --bg:#ffffff; --bg-alt:#f6f7f5; --surface:#ffffff; --line:#e3e6e1;
   --ink:#1d1d1b; --ink-2:#4a4a46; --ink-3:#74746e;
   --logo-bg:#ffffff;
@@ -27,100 +26,105 @@
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
     --red:#ff3b45; --red-ink:#ff6b72; --red-soft:#3a1416;
-    --green:#7cc84a; --green-ink:#8fd65d; --green-soft:#1b2a14;
-    --gold:#e2b64a; --gold-soft:#2e2612;
+    --green:#7cc84a; --green-ink:#8fd65d;
     --bg:#121412; --bg-alt:#181b18; --surface:#1c1f1c; --line:#2d322d;
     --ink:#f1f2ef; --ink-2:#c5c8c2; --ink-3:#979b94;
-    --logo-bg:#ffffff; --shadow:none;
+    --shadow:none;
   }
 }
 :root[data-theme="dark"]{
   --red:#ff3b45; --red-ink:#ff6b72; --red-soft:#3a1416;
-  --green:#7cc84a; --green-ink:#8fd65d; --green-soft:#1b2a14;
-  --gold:#e2b64a; --gold-soft:#2e2612;
+  --green:#7cc84a; --green-ink:#8fd65d;
   --bg:#121412; --bg-alt:#181b18; --surface:#1c1f1c; --line:#2d322d;
   --ink:#f1f2ef; --ink-2:#c5c8c2; --ink-3:#979b94;
-  --logo-bg:#ffffff; --shadow:none;
+  --shadow:none;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;font-size:15px;line-height:1.55}
 a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 16px}
 @media(min-width:720px){.wrap{padding:0 32px}}
-.display{font-family:"Barlow Condensed",sans-serif;font-weight:700;letter-spacing:.01em;line-height:1.02}
+.display{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;letter-spacing:.01em;line-height:1.02}
 
-/* ---------- Header ---------- */
-header.hero{position:relative;background:var(--red);color:#fff;overflow:hidden}
-.hero .wrap{position:relative;z-index:1;padding-top:22px;padding-bottom:40px}
+/* ---------- En-tête ---------- */
+header.hero{position:relative;background:#e30613;color:#fff;overflow:hidden}
+.hero .wrap{position:relative;z-index:1;padding-top:22px;padding-bottom:48px}
 .brandbar{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .brandbar img{display:block;height:40px;width:auto}
 .brandbar .sep{width:1px;height:30px;background:rgba(255,255,255,.55)}
 .brandbar img.edu{height:22px}
-.hero h1{font-size:clamp(40px,7vw,78px);margin:34px 0 6px;text-transform:uppercase}
-.hero .sub{font-size:clamp(15px,1.8vw,19px);max-width:720px;margin:0 0 22px;font-weight:500;opacity:.95}
-.meta{display:flex;flex-wrap:wrap;gap:10px 22px;font-weight:600;font-size:14px}
-.meta span{display:inline-flex;align-items:center;gap:8px}
-.meta svg{width:18px;height:18px;flex:none}
-.cta{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:#fff;color:var(--red-ink);text-decoration:none;font-weight:700;font-size:14px;padding:11px 18px;border-radius:999px}
-.cta:hover{background:#ffeef0}
-.hexdeco{position:absolute;right:-60px;top:-40px;width:420px;height:auto;opacity:.95;pointer-events:none}
+@media(max-width:420px){.brandbar .sep{display:none}.brandbar{gap:12px 18px}}
+.hero h1{font-size:clamp(40px,7vw,78px);margin:34px 0 10px;text-transform:uppercase}
+.hero .sub{font-size:clamp(15px,1.8vw,19px);max-width:760px;margin:0;font-weight:500;opacity:.95}
+.hexdeco{position:absolute;right:-60px;top:-40px;width:420px;height:auto;pointer-events:none}
 @media(max-width:720px){.hexdeco{width:260px;right:-110px;top:auto;bottom:-60px;opacity:.5}}
 
-/* ---------- KPI strip ---------- */
-.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:-22px;position:relative;z-index:2;box-shadow:var(--shadow)}
+/* ---------- Chiffres clés ---------- */
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:-26px;position:relative;z-index:2;box-shadow:var(--shadow)}
 @media(min-width:720px){.kpis{grid-template-columns:repeat(4,1fr)}}
 .kpi{background:var(--surface);padding:16px 18px}
-.kpi b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:40px;line-height:1;color:var(--green-ink);font-variant-numeric:tabular-nums}
+.kpi b{display:block;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:40px;line-height:1;color:var(--green-ink);font-variant-numeric:tabular-nums}
 .kpi span{font-size:13px;color:var(--ink-2);font-weight:500}
 
-/* ---------- Section titles ---------- */
+/* ---------- Titres de section ---------- */
 section{padding:48px 0 8px}
 .eyebrow{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red-ink)}
-.eyebrow i{width:14px;height:16px;background:var(--red);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);display:inline-block}
+.eyebrow i{width:14px;height:16px;background:var(--red);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);display:inline-block;flex:none}
 h2.display{font-size:clamp(32px,4.5vw,46px);color:var(--green-ink);margin:8px 0 6px;text-transform:uppercase}
-.lead{color:var(--ink-2);max-width:760px;margin:0}
+.lead{color:var(--ink-2);max-width:780px;margin:0}
 
 /* ---------- Palmarès ---------- */
-.podium{display:grid;gap:22px;margin-top:24px}
+.session-title{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:34px 0 0}
+.session-title .tag{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:22px;text-transform:uppercase;background:var(--red);color:#fff;padding:4px 14px;border-radius:6px;letter-spacing:.02em}
+.session-title .tag.old{background:var(--ink-2);color:var(--bg)}
+.session-title span.desc{font-size:14px;color:var(--ink-2);font-weight:600}
+.podium{display:grid;gap:22px;margin-top:16px}
 @media(min-width:980px){.podium{grid-template-columns:1fr 1fr}}
 .podium-col{background:var(--bg-alt);border:1px solid var(--line);border-radius:18px;padding:18px}
 .podium-col h3{margin:0 0 14px;font-size:26px;text-transform:uppercase;display:flex;align-items:center;gap:10px}
-.podium-col h3 .dot{width:12px;height:12px;border-radius:3px}
+.dot{width:12px;height:12px;border-radius:3px;flex:none;display:inline-block}
 .trophies{display:grid;gap:12px;grid-template-columns:1fr}
 @media(min-width:560px){.trophies{grid-template-columns:1fr 1fr}}
 .trophy{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px;cursor:pointer;text-align:left;font:inherit;color:inherit;transition:border-color .15s, transform .15s}
 .trophy:hover{border-color:var(--red);transform:translateY(-2px)}
+@media(hover:none){.trophy:hover{transform:none}}
 .trophy .tname{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--red-ink);line-height:1.3}
 .trophy .tlogo{height:64px;background:var(--logo-bg);border-radius:10px;display:flex;align-items:center;justify-content:center;padding:8px 14px;border:1px solid #eceeea}
 .trophy .tlogo img{max-height:100%;max-width:100%;object-fit:contain}
 .trophy .tco{font-weight:700;font-size:15px;line-height:1.25}
 .trophy .tsol{font-size:13px;color:var(--ink-3);margin-top:-6px}
 
-/* ---------- Toolbar ---------- */
-.toolbar{position:relative;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:20px}
+/* ---------- Barre de filtres ---------- */
+.toolbar{position:relative;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:28px}
 @media(min-width:720px) and (min-height:560px){.toolbar{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}}
-@media(max-width:560px){.count{margin-left:0;width:100%}.seg{width:100%}.seg button{flex:1}}
 .toolbar .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-top:12px;padding-bottom:12px}
 .seg{display:inline-flex;background:var(--bg-alt);border:1px solid var(--line);border-radius:999px;padding:3px;flex-wrap:wrap}
 .seg button{font:inherit;font-size:13px;font-weight:600;border:0;background:transparent;color:var(--ink-2);padding:7px 14px;border-radius:999px;cursor:pointer;min-height:34px}
 .seg button[aria-pressed="true"]{background:var(--red);color:#fff}
 .search{flex:1 1 220px;display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:0 14px;min-height:40px}
-.search input{border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:14px;width:100%;padding:8px 0}
+.search input{border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:16px;width:100%;padding:8px 0}
+@media(min-width:720px){.search input{font-size:14px}}
 .search svg{width:16px;height:16px;color:var(--ink-3);flex:none}
-.toggle{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--ink-2);cursor:pointer;user-select:none}
+.toggle{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--ink-2);cursor:pointer;user-select:none;min-height:34px}
 .toggle input{accent-color:var(--red);width:16px;height:16px}
 .count{font-size:13px;color:var(--ink-3);margin-left:auto}
+@media(max-width:560px){.count{margin-left:0;width:100%}.seg{width:100%}.seg button{flex:1}}
 
-/* ---------- Cards ---------- */
-.group{padding-top:30px}
+/* ---------- Fiches ---------- */
+.sess{padding-top:36px}
+.sess-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.sess-head h2{margin:0;font-size:clamp(34px,5vw,52px);text-transform:uppercase;color:var(--ink)}
+.sess-head span{font-size:14px;color:var(--ink-3);font-weight:600}
+.group{padding-top:22px}
 .group-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:3px solid var(--red);padding-bottom:8px;margin-bottom:18px}
-.group-head h3{margin:0;font-size:clamp(26px,3.4vw,34px);text-transform:uppercase;color:var(--green-ink)}
+.group-head h3{margin:0;font-size:clamp(24px,3.2vw,32px);text-transform:uppercase;color:var(--green-ink);display:flex;align-items:center;gap:10px}
 .group-head span{font-size:13px;color:var(--ink-3);font-weight:600}
 .grid{display:grid;gap:16px;grid-template-columns:1fr}
 @media(min-width:720px){.grid{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;overflow:hidden;scroll-margin-top:90px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;overflow:hidden;scroll-margin-top:90px;min-width:0}
 .card.prize{border-color:var(--red);border-top-width:4px}
 .card.flash{animation:flash 1.6s ease}
 @keyframes flash{0%,40%{box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 45%,transparent)}100%{box-shadow:var(--shadow)}}
@@ -140,14 +144,13 @@ h2.display{font-size:clamp(32px,4.5vw,46px);color:var(--green-ink);margin:8px 0 
 .links{display:flex;flex-wrap:wrap;gap:8px}
 .links .row{display:flex;gap:6px;min-width:0;max-width:100%}
 .links .row .chip:first-child{min-width:0}
-@media(hover:none){.trophy:hover{transform:none}}
-.chip.icon{padding:6px 9px}
-.chip.icon .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.chip.icon.copied::after{content:"Copié";font-size:12px}
 .chip{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:12.5px;font-weight:600;text-decoration:none;color:var(--ink);cursor:pointer;font-family:inherit;max-width:100%}
 .chip:hover{border-color:var(--red);color:var(--red-ink)}
 .chip svg{width:14px;height:14px;flex:none}
 .chip .t{overflow-wrap:anywhere;line-height:1.3}
+.chip.icon{padding:6px 9px}
+.chip.icon .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.chip.icon.copied::after{content:"Copié";font-size:12px}
 .chip.copied{border-color:var(--green);color:var(--green-ink)}
 .empty{padding:40px 0;text-align:center;color:var(--ink-3)}
 footer{margin-top:56px;border-top:1px solid var(--line);padding:22px 0 36px;font-size:12.5px;color:var(--ink-3)}
@@ -179,43 +182,28 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       <span class="sep"></span>
       <img class="edu" src="assets/edurenov.png" alt="Édurénov">
     </div>
-    <h1 class="display">Défis de l'innovation #2<br>Les lauréats 2026</h1>
-    <p class="sub">Les solutions qui accélèrent la rénovation du parc public : 15 lauréats sur deux défis, gestion de l'eau et outils d'aide à la décision, et 8 trophées remis par le jury.</p>
-    <div class="meta">
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Mardi 15 décembre 2026 · 17h00 – 18h30</span>
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Hub des Territoires · 72 avenue Pierre Mendès France, 75013 Paris</span>
-    </div>
-    <a class="cta" href="https://www.banquedesterritoires.fr/evenements/defis-de-linnovation-2-les-solutions-qui-accelerent-la-renovation-du-parc-public" target="_blank" rel="noopener">S'inscrire à l'événement
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+    <h1 class="display">Défis de l'innovation<br>Les lauréats 2026</h1>
+    <p class="sub">Les solutions qui accélèrent la rénovation des écoles et des équipements sportifs. Découvrez les lauréats des Défis #2 et des Défis #1, et les trophées remis par les jurys.</p>
   </div>
 </header>
 
 <div class="wrap">
-  <div class="kpis" role="list">
-    <div class="kpi" role="listitem"><b>15</b><span>lauréats</span></div>
-    <div class="kpi" role="listitem"><b>2</b><span>défis</span></div>
-    <div class="kpi" role="listitem"><b>8</b><span>trophées remis</span></div>
-    <div class="kpi" role="listitem"><b>1<sup style="font-size:.45em">er</sup> déc.</b><span>sessions de pitch devant jury</span></div>
-  </div>
+  <div class="kpis" id="kpis" role="list"></div>
 
   <section id="palmares">
     <div class="eyebrow"><i></i>Palmarès</div>
     <h2 class="display">Les trophées</h2>
-    <p class="lead">Quatre trophées par défi : impact environnemental, déployabilité en milieu scolaire et sportif, innovation de rupture et coup de cœur du jury. Cliquez sur un trophée pour voir la fiche du lauréat.</p>
-    <div class="podium" id="podium"></div>
+    <p class="lead">Quatre trophées par défi : impact environnemental, déployabilité en milieu scolaire, innovation de rupture et coup de cœur du jury. Touchez un trophée pour voir la fiche du lauréat.</p>
+    <div id="podium"></div>
   </section>
 </div>
 
-<div class="toolbar" id="lauréats">
+<div class="toolbar">
   <div class="wrap">
-    <div class="seg" role="group" aria-label="Filtrer par défi" id="segDefi">
-      <button type="button" data-v="all" aria-pressed="true">Tous</button>
-      <button type="button" data-v="eau" aria-pressed="false">Gestion de l'eau</button>
-      <button type="button" data-v="dec" aria-pressed="false">Aide à la décision</button>
-    </div>
+    <div class="seg" role="group" aria-label="Filtrer par session" id="segSess"></div>
     <label class="toggle"><input type="checkbox" id="onlyPrize"> Primés uniquement</label>
-    <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Rechercher une société, une solution…" aria-label="Rechercher"></label>
-    <span class="count" id="count"></span>
+    <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Rechercher une société, une solution…" aria-label="Rechercher"></label>
+    <span class="count" id="count" aria-live="polite"></span>
   </div>
 </div>
 
@@ -223,15 +211,26 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 
 <footer>
   <div class="wrap">
-    <span>Défis de l'innovation Édurénov · Saison 2 · 2026 — Banque des Territoires</span>
+    <span>Défis de l'innovation Édurénov — Banque des Territoires</span>
     <span>Organisation : Impulse Partners</span>
   </div>
 </footer>
 
 <script>
+/* ═══════════════════════════════════════════════════════════════
+   DONNÉES — sessions, défis, trophées et lauréats.
+   Les sessions s'affichent dans l'ordre du tableau SESSIONS
+   (la plus récente en premier).
+   ═══════════════════════════════════════════════════════════════ */
+const SESSIONS = [
+  {id:"s2", label:"Défis #2", desc:"Gestion de l'eau · Outils d'aide à la décision", defis:["eau","dec"]},
+  {id:"s1", label:"Défis #1", desc:"Rénovation responsable · Confort d'été", defis:["renov","confort"]}
+];
 const DEFIS = {
-  eau: {name: "Gestion de l'eau", color: "var(--blue)"},
-  dec: {name: "Outils d'aide à la décision", color: "var(--green)"}
+  eau:     {session:"s2", name:"Gestion de l'eau",            color:"#3aa6d8"},
+  dec:     {session:"s2", name:"Outils d'aide à la décision", color:"#5fa82e"},
+  renov:   {session:"s1", name:"Rénovation responsable",      color:"#b8321c"},
+  confort: {session:"s1", name:"Confort d'été",               color:"#0b7380"}
 };
 const TROPHY_ORDER = ["impact","deploy","innov","coeur"];
 const TROPHIES = {
@@ -240,8 +239,10 @@ const TROPHIES = {
   innov:{name:"Trophée de l'innovation de rupture", cls:"t-innov"},
   coeur:{name:"Coup de cœur du jury", cls:"t-coeur"}
 };
+// Intitulés propres à une session (Défis #1 : « en milieu scolaire »)
+const TROPHY_LABELS = { s1:{deploy:"Trophée de la déployabilité en milieu scolaire"} };
 
-const L = [
+const L2 = [
   // ---------- Gestion de l'eau ----------
   {id:"o2d", defi:"eau", co:"O2D Environnement", logo:"logo_o2d-environnement.png", trophy:"impact",
    sol:"Concept constructif TTE® nouvelle génération",
@@ -322,32 +323,160 @@ const L = [
    who:"Guillaume Niek", mail:"guillaume.niek@energisme.com", site:"https://www.energisme.com"}
 ];
 
+const L1 = [
+  // ---------- Défis #1 · Rénovation responsable ----------
+  {id:"trincollect", defi:"renov", co:"Tri'n'Collect", logo:"s1/trincollect.png", trophy:"impact",
+   sol:"Tri, collecte et recyclage des déchets de chantier",
+   s:"Tri à la source, dépôts de massification locaux et filières de recyclage : 94 % des déchets de chantier sont valorisés. La solution inclut la formation des compagnons, un interlocuteur dédié par chantier et la production automatique des documents réglementaires.",
+   c:"Entreprise à mission fondée en 2019 à Saint-Herblain (Nantes).",
+   rex:"Groupe Voltaire, Angers — 2024/2025",
+   who:"Quentin Charoy", mail:["quentin.charoy@tri-n-collect.fr"], site:"https://www.tri-n-collect.fr"},
+  {id:"cycleup", defi:"renov", co:"Cycle Up", logo:"s1/cycleup.png", trophy:"deploy",
+   sol:"Reconditionnement industriel de sanitaires",
+   s:"Atelier industriel à Noisy-le-Sec qui collecte, nettoie par ultrasons et contrôle les sanitaires issus de chantiers (7 000 unités prévues en 2026). Le label ReQR, co-développé avec le CSTB, garantit leur conformité et leur assurabilité.",
+   c:"Entreprise à mission fondée en 2017, spécialiste du réemploi des matériaux du bâtiment.",
+   rex:"Réhabilitation de 299 logements, Sarcelles (95) · Lycée Fresnel, Paris — 2024",
+   who:"Hugo Bonnet", mail:["hugo.bonnet@cycle-up.fr"], site:"https://www.cycle-up.fr"},
+  {id:"revibat", defi:"renov", co:"Revibat", logo:"s1/revibat.png", trophy:"innov",
+   sol:"Isolant 100 % issu de déchets de laine de verre",
+   s:"REVIVER P, premier panneau isolant fabriqué à 100 % à partir de laine de verre issue de curage et de démolition : incombustible, certifié ACERMI (λ = 0,035 W/m·K), avec une empreinte de 3,48 kg CO₂eq/m², près de trois fois moins qu'une laine de bois.",
+   c:"Start-up industrielle de l'économie circulaire fondée en 2020, usine à Monthyon (77), soutenue par l'ADEME, Bpifrance et la Région Île-de-France.",
+   rex:"Certifié ACERMI — FDES disponible",
+   who:"Nicolas Brousse", mail:["nicolas.brousse@revibat.com"], site:"https://www.revibat.com"},
+  {id:"nathh", defi:"renov", co:"Nat'H Nature Harmonie", logo:"s1/nathh.png", trophy:"coeur",
+   sol:"Nichoirs biosourcés intégrés à l'isolation extérieure",
+   s:"Nichoirs en béton de bois intégrés à l'isolation thermique par l'extérieur pendant la rénovation, pour remplacer les cavités détruites par les travaux : 80 % de taux d'occupation en moins de deux ans (martinets, moineaux, chauves-souris).",
+   c:"Seul fabricant français de nichoirs biosourcés, certifié 100 % Made in France.",
+   rex:"Résidence Très Bourgeois, Suresnes — 2025 · EPAU Le Mans — 2026",
+   who:"Isabelle Dupuis · Olivier Winock", mail:["i.dupuis@nat-h.com","o.winock@nat-h.com"], site:"https://www.nat-h.com"},
+  {id:"arkeon", defi:"renov", co:"Arkeon Energy", logo:"s1/arkeon.png", trophy:null,
+   sol:"Thésauthermie : pompe à chaleur et stockage thermique",
+   s:"Pompes à chaleur haute efficacité couplées à un stockage thermique qui simule la géothermie, sans forage ni reprise des émetteurs : 30 à 50 % de facture énergétique en moins et 100 t de CO₂ évitées par an et par machine.",
+   c:"Entreprise française fondée en 2020, 15 collaborateurs, soutenue par l'ADEME et France 2030.",
+   rex:"Résidence Pervenches-Bruyères, Saint-Laurent-de-Chamousset (69) — 2024",
+   who:"Mathieu Andrieu", mail:["mathieu.andrieu@arkeonenergy.com"], site:"https://www.arkeonenergy.com"},
+  {id:"egis", defi:"renov", co:"Landboost by Egis", logo:"s1/egis.png", trophy:null,
+   sol:"Biodiversité du bâti en rénovation",
+   s:"Diagnostic écologique avant démolition ou rénovation pour repérer les espèces protégées (oiseaux, chauves-souris, reptiles), puis ajustements légers des plans pour préserver ou créer des habitats, pour un coût négligeable à l'échelle du projet.",
+   c:"Egis, groupe international d'ingénierie et de conseil.",
+   rex:"Projets Egis à l'échelle nationale",
+   who:"Matthieu Suc", mail:["matthieu.suc@egis-group.com"], site:"https://www.egis-group.com/sectors/landboost-by-egis"},
+  {id:"metamo", defi:"renov", co:"METAMO", logo:"s1/metamo.png", trophy:null,
+   sol:"Réemploi d'éléments métalliques de construction",
+   s:"Charpentes de réemploi, serrurerie (clôtures, garde-corps) et mobilier urbain 100 % métal réemployé, déjà installés dans des établissements scolaires d'Occitanie. À pleine capacité, l'usine d'Auch évitera plus de 3 400 t de CO₂e par an.",
+   c:"Fondée en 2022 à Auch, 7 collaborateurs, soutenue par l'ADEME et le CTICM.",
+   rex:"Collège des Ponts Jumeaux, Toulouse (31) — 2025",
+   who:"Maël Arribas", mail:["mael.arribas@metamo-metal.fr"], site:"https://www.metamo-metal.fr"},
+  {id:"powerroad", defi:"renov", co:"Power Road (Vinci)", logo:"s1/powerroad.png", trophy:null,
+   sol:"Chaussée thermoactive",
+   s:"Des tubes intégrés à l'enrobé captent l'énergie solaire de la chaussée, la stockent dans des sondes géothermiques et la restituent aux bâtiments par pompe à chaleur. En été, la surface perd jusqu'à 10 °C ; jusqu'à 95 % d'émissions en moins qu'une solution gaz.",
+   c:"VINCI Construction (Eurovia) : 30 réalisations en France et à l'international.",
+   rex:"École Louis Pergaud, Coulounieix-Chamiers (24) — 2025/2026",
+   who:"Loïc Bernard", mail:["loic.bernard@vinci-construction.com"], site:"https://www.vinci.com/en/actions-and-missions/our-missions/building-sustainable-living-environments/innovating-sustainable-construction/power-road"},
+  {id:"reempro", defi:"renov", co:"Réempro", logo:"s1/reempro.png", trophy:null,
+   sol:"Réemploi de matériaux de construction",
+   s:"Collecte, tri et remise sur le marché de matériaux et d'équipements de bâtiment en bon état (menuiseries, cloisons, revêtements, sanitaires) : 50 à 90 % de carbone en moins et 30 à 70 % d'économies sur l'achat de matériaux.",
+   c:"PME spécialiste du réemploi, avec des plateformes physiques de collecte et de redistribution.",
+   rex:"Pépithèque de Bondy (93) — 2026",
+   who:"Cyril Deshaires", mail:["cyril@reempro.com"], site:"https://www.reempro.com"},
+
+  // ---------- Défis #1 · Confort d'été ----------
+  {id:"wallup", defi:"confort", co:"Wall'Up Préfa", logo:"s1/wallup.png", trophy:"impact",
+   sol:"Parois préfabriquées bois et béton de chanvre",
+   s:"Parois HempSYS et HempDUB préfabriquées hors site, en ossature bois remplie de béton de chanvre seine-et-marnais : 2,98 kg éqCO₂/m² et, selon le Cerema, des besoins de chauffage réduits de 70 %.",
+   c:"Entreprise francilienne des filières bois et chanvre, soutenue par la Caisse des Dépôts.",
+   rex:"École Jacques Prévert, Trilport (77) — 2023/2024 · Lycée Jules Ferry, Coulommiers (77) — 2026",
+   who:"Mathias Lauff", mail:["etudes@wallup.fr"], site:"https://www.wallup.fr"},
+  {id:"revilo", defi:"confort", co:"Revilo (Vinci)", logo:"s1/revilo.png", trophy:"deploy",
+   sol:"Rafraîchissement urbain et désimperméabilisation",
+   s:"Offre systémique qui combine végétation, gestion des eaux pluviales, revêtements perméables à fort albédo et sols fertiles issus de l'économie circulaire, pour transformer les îlots de chaleur en îlots de fraîcheur.",
+   c:"VINCI Construction (Eurovia), solution déployée sur tout le territoire national.",
+   rex:"École Mario Roustan, Castelnau-le-Lez (34) — 2025",
+   who:"David Rybojad · Christophe Scius", mail:["david.rybojad@vinci-construction.com","christophe.scius@vinci-construction.com"], site:"https://www.vinci-construction.com"},
+  {id:"eliosta", defi:"confort", co:"Eliosta", logo:"s1/eliosta.png", trophy:"innov",
+   sol:"Thermocadre, précadre biosourcé tout-en-un",
+   s:"Précadre en inox et béton de chanvre qui intègre hors site menuiserie, volet, store et panneau solaire, posé d'un bloc en applique extérieure : pont thermique réduit de 75 % (CSTB) et jusqu'à 12 °C de moins à l'intérieur en canicule.",
+   c:"Fondée en 2021 à Bordeaux, brevet unitaire européen, lauréate CSTB'Lab et in'li Lab 2025.",
+   rex:"Expérimentation en cours avec in'li (Action Logement)",
+   who:"Olivier Hoang Cazeneuve", mail:["OlivierHOANGCAZENEUVE@ELIOSTA.onmicrosoft.com"], site:null},
+  {id:"roofscapes", defi:"confort", co:"Roofscapes", logo:"s1/roofscapes.png", trophy:"coeur",
+   sol:"Plateformes bois végétalisées sur toits en pente",
+   s:"Plateformes en bois qui ombragent, végétalisent et rendent accessibles les toits en pente existants. Pendant la canicule de juillet 2024 à Paris : -31,9 °C en surface et -17,3 °C dans les combles, et deux fois plus de pollinisateurs en un an.",
+   c:"Société d'architecture parisienne soutenue par la Ville de Paris, la Région Île-de-France, l'ADEME et le Cerema.",
+   rex:"Académie du Climat, Paris 4e — 2024",
+   who:"Eytan Levi", mail:["eytan@roofscapes.studio"], site:"https://roofscapes.studio"},
+  {id:"demetair", defi:"confort", co:"Demet'Air", logo:"s1/demetair.png", trophy:null,
+   sol:"Végétalisation légère et biosourcée des toits et façades",
+   s:"VG HOLTZ repose sur un substrat biosourcé très léger (60 kg/m³ contre une tonne habituellement), posé sans renfort de structure : il retient jusqu'à 70 % des eaux pluviales et abaisse la température en toiture de 2 à 5 °C.",
+   c:"Start-up toulousaine à mission, labellisée Solar Impulse.",
+   rex:"Expérimentations en cours sur des bâtiments scolaires et tertiaires",
+   who:"Hélène Mariette", mail:["helene@demetair.fr"], site:"https://www.demetair.fr"},
+  {id:"enercool", defi:"confort", co:"Enercool", logo:"s1/enercool.png", trophy:null,
+   sol:"Cool roofing réfléchissant",
+   s:"Enercool Sunprotect, peinture de toiture sans PFAS qui renvoie jusqu'à 90 % des rayons solaires et abaisse de 6 °C la température intérieure lors des pics de chaleur, avec une mise en œuvre rapide et un budget maîtrisé.",
+   c:"Entreprise française de cool roofing ; références : Paris Habitat, EDF, La Poste, Airbus, Total.",
+   rex:"École Fougan de Mer, Bouguenais (44) — 2023 · École George Sand, Clermont-Ferrand (63) — 2024",
+   who:"Maxime Claval", mail:["maxime@enercool.fr"], site:"https://www.enercool.fr"},
+  {id:"hxperience", defi:"confort", co:"Hxperience", logo:"s1/hxperience.png", trophy:null,
+   sol:"SMATI, plateforme Smart Building",
+   s:"Plateforme IoT et IA qui pilote ventilation, chauffage et climatisation selon les usages réels et régule les flux d'air pour la qualité de l'air : 10 à 25 % d'énergie économisée, compatible avec le décret BACS.",
+   c:"Société fondée en 2015, rachetée en 2023 par un groupe canadien, présente en Europe, au Canada et aux États-Unis.",
+   rex:"Plus de 25 écoles et groupes scolaires, Châlons-en-Champagne — 2025",
+   who:"Patrick Fichou", mail:["patrick.fichou@decide4action.com"], site:"https://www.hxperience.com"},
+  {id:"soleneos", defi:"confort", co:"Soleneos", logo:"s1/soleneos.png", trophy:null,
+   sol:"C-SCOOL, simulation du confort d'été des cours",
+   s:"Simulation microclimatique qui évalue le confort thermique des cours d'école en canicule (indicateur UTCI), localise les zones d'inconfort et chiffre, avant travaux, les gains des scénarios d'ombrage, de végétalisation et de désimperméabilisation.",
+   c:"Bureau d'études nantais spécialisé dans le microclimat urbain.",
+   rex:"Cour de l'école George Sand et école maternelle Raspail, Tours (37) — 2025",
+   who:"Benjamin Morille", mail:["benjamin.morille@soleneos.fr"], site:"https://www.soleneos.fr"},
+  {id:"vertuo", defi:"confort", co:"Vertuo", logo:"s1/vertuo.png", trophy:null,
+   sol:"Bocage urbain autonome alimenté par l'eau de pluie",
+   s:"Les eaux pluviales forment une réserve qui alimente les plantes par capillarité : jusqu'à 90 jours sans arrosage, des îlots de fraîcheur grâce à une terre toujours humide et 80 % de coûts d'entretien en moins.",
+   c:"Entreprise du Perreux-sur-Marne soutenue par GreenTech, Météo-France, Solar Impulse et la Caisse des Dépôts.",
+   rex:"La Villette, Paris 19e — 2024",
+   who:"Baptiste Laurent", mail:["baptiste@vertuo.city"], site:"https://vertuo.city"}
+];
+const ALL = [...L2, ...L1];
+
+/* ═══════════════════════════════════════════════════════════════ */
 const ICON = {
-  trophy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>',
-  mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',
-  copy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>',
-  web:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>'
+  mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',
+  copy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>',
+  web:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>'
 };
-const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const host = u => u.replace(/^https?:\/\//,'').replace(/^www\./,'').replace(/\/$/,'');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const host = u => u.replace(/^https?:\/\//,'').replace(/^www\./,'').replace(/\/$/,'').split('/')[0];
+const sessOf = x => DEFIS[x.defi].session;
+const tName = x => (TROPHY_LABELS[sessOf(x)] || {})[x.trophy] || TROPHIES[x.trophy].name;
+const mails = x => Array.isArray(x.mail) ? x.mail : [x.mail];
+const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+
+// ---------- Chiffres clés ----------
+document.getElementById('kpis').innerHTML = [
+  [ALL.length, 'lauréats'], [Object.keys(DEFIS).length, 'défis'],
+  [ALL.filter(x => x.trophy).length, 'trophées remis'], [SESSIONS.length, 'sessions']
+].map(([n,l]) => `<div class="kpi" role="listitem"><b>${n}</b><span>${l}</span></div>`).join('');
 
 // ---------- Palmarès ----------
 const podium = document.getElementById('podium');
-podium.innerHTML = Object.entries(DEFIS).map(([k,d]) => {
-  const items = TROPHY_ORDER.map(t => L.find(x => x.defi===k && x.trophy===t)).filter(Boolean);
-  return `<div class="podium-col">
-    <h3 class="display"><span class="dot" style="background:${d.color}"></span>${esc(d.name)}</h3>
-    <div class="trophies">${items.map(x => `
-      <button class="trophy" type="button" data-go="${x.id}">
-        <span class="tname"><span class="hexi"><i class="ticon ${TROPHIES[x.trophy].cls}"></i></span>${esc(TROPHIES[x.trophy].name)}</span>
-        <span class="tlogo"><img src="assets/${x.logo}" alt="Logo ${esc(x.co)}" loading="lazy"></span>
-        <span class="tco">${esc(x.co)}</span>
-        <span class="tsol">${esc(x.sol)}</span>
-      </button>`).join('')}
-    </div></div>`;
-}).join('');
+podium.innerHTML = SESSIONS.map((S,i) => `
+  <div class="session-title"><span class="tag${i?' old':''}">${esc(S.label)}</span><span class="desc">${esc(S.desc)}</span></div>
+  <div class="podium">${S.defis.map(k => {
+    const d = DEFIS[k];
+    const items = TROPHY_ORDER.map(t => ALL.find(x => x.defi===k && x.trophy===t)).filter(Boolean);
+    return `<div class="podium-col">
+      <h3 class="display"><span class="dot" style="background:${d.color}"></span>${esc(d.name)}</h3>
+      <div class="trophies">${items.map(x => `
+        <button class="trophy" type="button" data-go="${x.id}">
+          <span class="tname"><span class="hexi"><i class="ticon ${TROPHIES[x.trophy].cls}"></i></span>${esc(tName(x))}</span>
+          <span class="tlogo"><img src="assets/${x.logo}" alt="Logo ${esc(x.co)}" loading="lazy"></span>
+          <span class="tco">${esc(x.co)}</span>
+          <span class="tsol">${esc(x.sol)}</span>
+        </button>`).join('')}
+      </div></div>`;
+  }).join('')}</div>`).join('');
 
-// ---------- Cards ----------
+// ---------- Fiches ----------
 const cardsEl = document.getElementById('cards');
 function card(x){
   return `<article class="card${x.trophy?' prize':''}" id="c-${x.id}">
@@ -355,45 +484,54 @@ function card(x){
       <div class="logo"><img src="assets/${x.logo}" alt="Logo ${esc(x.co)}" loading="lazy"></div>
       <div><h4>${esc(x.co)}</h4><div class="sol">${esc(x.sol)}</div></div>
     </div>
-    ${x.trophy?`<span class="badge"><i class="ticon ${TROPHIES[x.trophy].cls}"></i>${esc(TROPHIES[x.trophy].name)}</span>`:''}
+    ${x.trophy?`<span class="badge"><i class="ticon ${TROPHIES[x.trophy].cls}"></i>${esc(tName(x))}</span>`:''}
     <div class="card-body">
       <div class="blk"><h5>La solution</h5><p>${esc(x.s)}</p></div>
       <div class="blk"><h5>L'entreprise</h5><p>${esc(x.c)}</p></div>
+      ${x.rex?`<div class="blk"><h5>Retour d'expérience</h5><p>${esc(x.rex)}</p></div>`:''}
     </div>
     <div class="card-foot">
       <div class="contact">Contact : <b>${esc(x.who)}</b></div>
       <div class="links">
-        <span class="row"><a class="chip" href="mailto:${esc(x.mail)}" title="Écrire à ${esc(x.mail)}">${ICON.mail}<span class="t">${esc(x.mail)}</span></a><button class="chip icon" type="button" data-copy="${esc(x.mail)}" title="Copier l'adresse e-mail" aria-label="Copier l'adresse e-mail">${ICON.copy}<span class="t">Copier</span></button></span>
-        <a class="chip" href="${esc(x.site)}" target="_blank" rel="noopener">${ICON.web}<span class="t">${esc(host(x.site))}</span></a>
+        ${mails(x).map(m => `<span class="row"><a class="chip" href="mailto:${esc(m)}" title="Écrire à ${esc(m)}">${ICON.mail}<span class="t">${esc(m)}</span></a><button class="chip icon" type="button" data-copy="${esc(m)}" title="Copier l'adresse e-mail" aria-label="Copier l'adresse e-mail">${ICON.copy}<span class="t">Copier</span></button></span>`).join('')}
+        ${x.site?`<a class="chip" href="${esc(x.site)}" target="_blank" rel="noopener">${ICON.web}<span class="t">${esc(host(x.site))}</span></a>`:''}
       </div>
     </div>
   </article>`;
 }
-const state = {defi:'all', prize:false, q:''};
-const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+
+const state = {sess:'all', prize:false, q:''};
+const seg = document.getElementById('segSess');
+seg.innerHTML = [['all','Toutes les sessions'], ...SESSIONS.map(S => [S.id, S.label])]
+  .map(([v,l]) => `<button type="button" data-v="${v}" aria-pressed="${v==='all'}">${esc(l)}</button>`).join('');
+
 function render(){
   const q = norm(state.q.trim());
   let total = 0;
-  const html = Object.entries(DEFIS).map(([k,d]) => {
-    if (state.defi!=='all' && state.defi!==k) return '';
-    const list = L.filter(x => x.defi===k)
-      .filter(x => !state.prize || x.trophy)
-      .filter(x => !q || norm([x.co,x.sol,x.s,x.c,x.trophy?TROPHIES[x.trophy].name:'',x.who].join(' ')).includes(q))
-      .sort((a,b) => (a.trophy?TROPHY_ORDER.indexOf(a.trophy):9) - (b.trophy?TROPHY_ORDER.indexOf(b.trophy):9));
-    total += list.length;
-    if (!list.length) return '';
-    return `<div class="group"><div class="group-head"><h3 class="display">${esc(d.name)}</h3><span>${list.length} lauréat${list.length>1?'s':''}</span></div>
-      <div class="grid">${list.map(card).join('')}</div></div>`;
+  const html = SESSIONS.filter(S => state.sess==='all' || state.sess===S.id).map((S,i) => {
+    const groups = S.defis.map(k => {
+      const d = DEFIS[k];
+      const list = ALL.filter(x => x.defi===k)
+        .filter(x => !state.prize || x.trophy)
+        .filter(x => !q || q.split(/\s+/).every(w => norm([x.co,x.sol,x.s,x.c,x.rex||'',x.trophy?tName(x):'',x.who,d.name].join(' ')).includes(w)))
+        .sort((a,b) => (a.trophy?TROPHY_ORDER.indexOf(a.trophy):9) - (b.trophy?TROPHY_ORDER.indexOf(b.trophy):9));
+      total += list.length;
+      if (!list.length) return '';
+      return `<div class="group"><div class="group-head"><h3 class="display"><span class="dot" style="background:${d.color}"></span>${esc(d.name)}</h3><span>${list.length} lauréat${list.length>1?'s':''}</span></div>
+        <div class="grid">${list.map(card).join('')}</div></div>`;
+    }).join('');
+    if (!groups) return '';
+    return `<section class="sess" aria-label="${esc(S.label)}"><div class="sess-head"><h2 class="display">${esc(S.label)}</h2><span>${esc(S.desc)}</span></div>${groups}</section>`;
   }).join('');
   cardsEl.innerHTML = html || '<p class="empty">Aucun lauréat ne correspond à cette recherche.</p>';
-  document.getElementById('count').textContent = `${total} / ${L.length} lauréats`;
+  document.getElementById('count').textContent = `${total} / ${ALL.length} lauréats`;
 }
 render();
 
-document.getElementById('segDefi').addEventListener('click', e => {
+seg.addEventListener('click', e => {
   const b = e.target.closest('button'); if(!b) return;
-  state.defi = b.dataset.v;
-  document.querySelectorAll('#segDefi button').forEach(x => x.setAttribute('aria-pressed', String(x===b)));
+  state.sess = b.dataset.v;
+  seg.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x===b)));
   render();
 });
 document.getElementById('onlyPrize').addEventListener('change', e => { state.prize = e.target.checked; render(); });
@@ -401,10 +539,10 @@ document.getElementById('q').addEventListener('input', e => { state.q = e.target
 
 podium.addEventListener('click', e => {
   const b = e.target.closest('[data-go]'); if(!b) return;
-  const x = L.find(y => y.id===b.dataset.go);
-  if (state.defi!=='all' && state.defi!==x.defi || state.q){
-    state.defi='all'; state.q=''; document.getElementById('q').value='';
-    document.querySelectorAll('#segDefi button').forEach(y => y.setAttribute('aria-pressed', String(y.dataset.v==='all')));
+  const x = ALL.find(y => y.id===b.dataset.go);
+  if ((state.sess!=='all' && state.sess!==sessOf(x)) || state.q){
+    state.sess='all'; state.q=''; document.getElementById('q').value='';
+    seg.querySelectorAll('button').forEach(y => y.setAttribute('aria-pressed', String(y.dataset.v==='all')));
     render();
   }
   const el = document.getElementById('c-'+x.id);
