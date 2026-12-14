@@ -66,6 +66,10 @@ button{font:inherit;color:inherit}
 .topnav a:hover{background:rgba(255,255,255,.14);opacity:1}
 .topnav a[aria-current="page"]{background:#fff;color:#c8050f;opacity:1}
 @media(min-width:900px){.topnav{display:flex}}
+.admlink{margin-left:auto;width:40px;height:40px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;opacity:.85;text-decoration:none}
+.admlink svg{width:20px;height:20px}
+.admlink:hover,.admlink[aria-current="page"]{background:rgba(255,255,255,.18);opacity:1}
+@media(min-width:900px){.admlink{margin-left:6px}}
 
 /* ═════════ Barre d'onglets (mobile) ═════════ */
 .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:var(--safe-b)}
@@ -307,6 +311,7 @@ footer a{color:var(--ink-3)}
       <a href="#laureats" data-nav="laureats">Lauréats</a>
       <a href="#proposer" data-nav="proposer">Proposer un thème</a>
     </nav>
+    <a class="admlink" href="#admin" data-nav="admin" aria-label="Espace admin" title="Espace admin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></a>
   </div>
 </header>
 
@@ -336,7 +341,7 @@ footer a{color:var(--ink-3)}
       </div>
       <div class="sec-title"><h2 class="display">Les défis</h2></div>
       <div class="defis" id="defisHome"></div>
-      <footer>Défis de l'innovation Édurénov — Banque des Territoires · Organisation : Impulse Partners</footer>
+      <footer>Défis de l'innovation Édurénov — Banque des Territoires · Organisation : Impulse Partners<br><a href="#admin">Espace admin</a></footer>
     </div>
   </section>
 
