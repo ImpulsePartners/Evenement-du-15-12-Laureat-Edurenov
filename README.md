@@ -1,30 +1,40 @@
 # Défis de l'innovation Édurénov – Les lauréats
 
-Site des lauréats des Défis de l'innovation Édurénov : Défis #2 (gestion de l'eau, outils d'aide à la décision) puis Défis #1 (rénovation responsable, confort d'été), avec les 16 trophées.
+Application web des lauréats des Défis de l'innovation Édurénov (Défis #2 puis Défis #1), avec un espace pour proposer les thèmes des prochains défis.
 
-Site statique : `index.html` + dossier `assets/` (logos). Aucune installation, aucune compilation.
-Compatible téléphone, tablette et ordinateur, en thème clair comme sombre.
+- **Navigation façon application** : barre d'onglets fixe en bas sur téléphone (Accueil, Palmarès, Lauréats, Proposer), onglets en haut sur ordinateur. Les fiches s'ouvrent dans un panneau glissant (on le ferme en glissant vers le bas, avec la croix ou avec le bouton retour du téléphone).
+- **Proposer un thème** : formulaire ouvert à tous (onglet « Proposer »).
+- **Espace admin** : `https://impulsepartners.github.io/Evenement-du-15-12-Laureat-Edurenov/#admin` — accessible avec le code administrateur, il liste les propositions, permet de les rechercher et de les exporter en CSV.
 
-En ligne : https://impulsepartners.github.io/EduRenov-Laureats/
+Site statique (`index.html` + `assets/`), aucune compilation.
 
-## Mettre à jour le dépôt GitHub
+## 1. Mettre le site à jour sur GitHub
 
-1. Ouvrir le dépôt `EduRenov-Laureats` sur github.com.
-2. **Add file → Upload files**, puis glisser le **contenu** de ce dossier : `index.html`, le dossier `assets`, `.nojekyll` et `README.md`.
-   L'ancien `index.html` est remplacé automatiquement.
-3. **Commit changes**. Le site se met à jour en une à deux minutes (Settings → Pages doit rester sur la branche `main`, dossier `/ (root)`).
+Dans le dépôt : **Add file → Upload files**, glisser `index.html`, le dossier `assets`, le dossier `apps-script`, `.nojekyll` et ce `README.md`, puis **Commit changes**.
 
-## Modifier le contenu
+## 2. Brancher le stockage des propositions (une seule fois, 10 minutes)
 
-Tout est dans le `<script>` en bas de `index.html` :
+Tant que cette étape n'est pas faite, le site fonctionne en **mode démonstration** : les propositions restent dans le navigateur de la personne qui les saisit, et le code admin de démonstration est `demo`.
 
-- `SESSIONS` : l'ordre des sessions affichées (la plus récente en premier).
-- `DEFIS` : nom et couleur de chaque défi.
-- `L2` (Défis #2) et `L1` (Défis #1) : une entrée par lauréat —
-  `co` société, `sol` solution, `s` description de la solution, `c` description de l'entreprise,
-  `rex` retour d'expérience (facultatif), `who` contact, `mail` (une ou plusieurs adresses), `site`, `logo`,
-  `trophy` : `"impact"`, `"deploy"`, `"innov"`, `"coeur"` ou `null`.
+1. Créer une **Google Sheet** vide, par exemple « Propositions de thèmes Édurénov ». Elle reste privée.
+2. Dans la feuille : **Extensions → Apps Script**. Remplacer tout le contenu par celui de `apps-script/Code.gs`.
+3. En haut du script, remplacer `changez-moi` par le **code administrateur** de votre choix.
+4. **Déployer → Nouveau déploiement** → type **Application Web** :
+   - Exécuter en tant que : **moi**
+   - Qui a accès : **tout le monde**
+   Valider, puis autoriser l'accès quand Google le demande.
+5. Copier l'**URL de l'application Web** (elle se termine par `/exec`).
+6. Dans `index.html`, chercher `SCRIPT_URL: ""` et coller l'URL entre les guillemets :
+   `SCRIPT_URL: "https://script.google.com/macros/s/…/exec"`
+7. Renvoyer `index.html` sur GitHub (étape 1).
 
-Pour ajouter une session 3 : ajouter une ligne dans `SESSIONS` (en premier), ses défis dans `DEFIS`, un tableau `L3`, puis `const ALL = [...L3, ...L2, ...L1];`.
+Test : ouvrir l'URL `/exec` dans un navigateur doit afficher `{"ok":true,…}`. Puis envoyer une proposition depuis le site : une ligne apparaît dans l'onglet **Propositions** de la feuille.
 
+Le code administrateur n'est jamais écrit dans la page publique : il est vérifié par le script Google. Pour le changer, modifier `CODE_ADMIN` dans le script puis **Déployer → Gérer les déploiements → crayon → Nouvelle version**.
+
+La Google Sheet est aussi un espace admin à part entière : vous pouvez y trier les propositions et utiliser la colonne **Statut**.
+
+## 3. Modifier les lauréats
+
+Les données sont dans le `<script>` de `index.html` : `SESSIONS`, `DEFIS`, `L2` (Défis #2) et `L1` (Défis #1).
 Pour changer un logo, remplacer le fichier dans `assets/` (ou `assets/s1/`) en gardant le même nom.
